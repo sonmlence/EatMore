@@ -6,6 +6,13 @@
     android:orientation="vertical"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <de.hdodenhof.circleimageview.CircleImageView
+        android:layout_width="38dp"
+        android:layout_height="38dp"
+        android:src="@drawable/komaru"
+android:layout_marginStart="329dp"
+        android:layout_marginTop="71dp"/>
+
     <ImageView
         android:layout_width="77dp"
         android:layout_height="73dp"
